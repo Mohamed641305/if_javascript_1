@@ -1,0 +1,14 @@
+.dollar{
+    padding: 10px;
+    font-size: 17px;
+    border-radius: 10px;
+    border: 2px solid #000;
+}
+.dollar:hover{
+    border-color: #2998f3;
+}
+.submit{
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 10px;
+}
